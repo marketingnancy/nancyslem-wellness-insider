@@ -31,11 +31,14 @@ html:has(.hn-page) body{margin:0;background:#f8f8f8}
 .hn-wrap{width:100%;max-width:760px;margin:0 auto;padding:0 16px}
 .hn-top{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line)}
 .hn-top .hn-wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.hn-urgent{background:#111;color:#fff;text-align:center;font-size:14px;font-weight:700;line-height:1.35;padding:7px 16px}
+.hn-urgent__clock{color:#ffd400;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;white-space:nowrap}
+.hn-fomo{margin:10px 0 0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#b3261e}
 .hn-brand{font-family:var(--serif);font-weight:500;font-size:23px;color:#000;letter-spacing:.08em;white-space:nowrap}
 .hn-btn{display:flex;align-items:center;justify-content:center;min-height:54px;padding:14px 22px;width:100%;background:var(--black);color:#f8f8f8!important;
  text-decoration:none;font-weight:600;font-size:17px;border-radius:2px;text-align:center}
 .hn-btn:hover{background:#333}.hn-btn.is-sm{width:auto;min-height:40px;padding:8px 16px;font-size:15px;white-space:nowrap}
-.hn-disc{background:var(--chip);font-size:13px;color:var(--soft)}.hn-disc p{margin:0;padding:6px 0}
+
 .hn-hero{padding:24px 0 8px}.hn-eyebrow{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:10px}
 .hn-lead{font-size:19px;color:var(--soft)}
 .hn-hero-img{margin:18px 0 14px}.hn-hero-img figcaption{font-size:13px;color:var(--soft);margin-top:6px}
@@ -73,8 +76,7 @@ clarity("set","landing_page","lem-in-their-own-words");
 <script data-cfasync="false" defer src="/nancy-triplewhale.js"></script>
 </head>
 <body><div class="hn-page">
-<header class="hn-top"><div class="hn-wrap"><span class="hn-brand">WELLNESS INSIDER</span><a class="hn-btn is-sm" href="/lem-in-their-own-words/offer/" data-slot="header" rel="sponsored">Shop the Lem</a></div></header>
-<div class="hn-disc"><div class="hn-wrap"><p>Advertising content</p></div></div>
+<header class="hn-top"><div class="hn-wrap"><span class="hn-brand">WELLNESS INSIDER</span><a class="hn-btn is-sm" href="/lem-in-their-own-words/offer/" data-slot="header" rel="sponsored">Shop the Lem</a></div><div class="hn-urgent" role="timer" data-deadline="2026-12-16T07:59:00Z"><span class="hn-urgent__label">Order by Tue, Dec 15 for Christmas delivery</span> <span class="hn-urgent__clock"></span></div></header>
 <main class="hn-wrap">
 <section class="hn-hero">
 <span class="hn-eyebrow">Reviews | December 2026</span>
@@ -105,10 +107,10 @@ clarity("set","landing_page","lem-in-their-own-words");
 
 <section class="hn-final"><h2>Try it yourself</h2>
 <p><strong>The Lem: $89, down from $159.</strong> 4.8 stars from 21,927 reviews, and Nancy’s Christmas scratch card takes another 25% off at checkout, so it’s $66.75. It ships in discreet packaging, with a 30-day satisfaction guarantee and a 12-month warranty.</p>
-<a class="hn-btn" href="/lem-in-their-own-words/offer/" data-slot="final" rel="sponsored">Get the Lem for $66.75 &rarr;</a></section>
+<a class="hn-btn" href="/lem-in-their-own-words/offer/" data-slot="final" rel="sponsored">Get the Lem for $66.75 &rarr;</a><p class="hn-fomo">Selling fast. This price won’t last.</p></section>
 </main>
 <footer class="hn-foot"><div class="hn-wrap"><span class="hn-brand">WELLNESS INSIDER</span>
-<p><strong>Advertiser disclosure:</strong> This page is advertising content for the Lem, made by Hello Nancy, a brand of Care &amp; Bloom Limited. It’s not an independent report, and this relationship affects which reviews appear and how they’re presented.</p><p>The reviews are verified, non-incentivized five-star reviews of the Lem on hellonancy.com, quoted word for word and shortened where marked “…”. Petra D. wrote in German and Marta C. in Spanish; the English is a translation. Photos were posted by the reviewers with their reviews. The 1.1 million figure is Hello Nancy’s count of Lems sold since the 2023 launch. The price, rating and offer are as shown on hellonancy.com on December 13, 2026, and can change.</p></div></footer>
+<p>This page is an advertisement. The reviews are verified buyer reviews from hellonancy.com, quoted as written (shortened where marked “…”; Petra D.’s and Marta C.’s are translated). The 1.1 million figure is Hello Nancy’s count. Prices and offers were checked on December 13, 2026 and may change. Delivery times are estimates. For adults 18+.</p></div></footer>
 <div class="hn-sticky"><a class="hn-btn" href="/lem-in-their-own-words/offer/" data-slot="sticky" rel="sponsored">The Lem: $66.75 at checkout &rarr;</a></div>
 </div>
 <script>(function(){
@@ -125,5 +127,9 @@ if(s&&h&&"IntersectionObserver"in window){var past=false,atEnd=false,set=functio
 new IntersectionObserver(function(e){past=e[0].boundingClientRect.bottom<0;set()}).observe(h);
 if(f)new IntersectionObserver(function(e){atEnd=e[0].isIntersecting||e[0].boundingClientRect.top<0;set()}).observe(f);}
 })();</script>
+<script>(function(){var T=[].slice.call(document.querySelectorAll('.hn-urgent[data-deadline]'));if(!T.length)return;
+var p=function(x){return(x<10?'0':'')+x},tick=function(){var n=Date.now();T.forEach(function(el){var left=Date.parse(el.getAttribute('data-deadline'))-n,c=el.querySelector('.hn-urgent__clock');
+if(!(left>0)){var e=new Date(n);e.setHours(23,59,59,999);left=e-n;el.querySelector('.hn-urgent__label').textContent='Order by end of day for express delivery'}
+var s=Math.floor(left/1e3),d=Math.floor(s/86400);c.textContent='Cutoff in '+(d?d+'d ':'')+p(Math.floor(s%86400/3600))+'h '+p(Math.floor(s%3600/60))+'m '+p(s%60)+'s'})};tick();setInterval(tick,1000)})();</script>
 </body>
 </html>
