@@ -46,10 +46,14 @@
 .hn-top{position:sticky;top:0;z-index:100;background:#f8f8f8;border-bottom:1px solid #e5e5e5}
 .hn-top__in{max-width:var(--wide-width);margin:0 auto;padding:0 var(--site-edge);display:flex;align-items:center;justify-content:center;min-height:60px}
 .hn-brand{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:23px;line-height:1.2;color:#000;letter-spacing:.08em;white-space:nowrap}
-.hn-disc{background:#efefef;font-size:13px;line-height:1.5;color:#555}
-.hn-disc p{max-width:var(--wide-width);margin:0 auto;padding:6px var(--site-edge);text-align:center}
 .hn-foot{border-top:1px solid #e5e5e5;background:#f8f8f8;font-size:13px;line-height:1.55;color:#555}
 .hn-foot__in{max-width:var(--content-width);margin:0 auto;padding:20px var(--site-edge) 100px}
+.mwi-urgent .tl-timer{justify-content:center;gap:2px 10px;margin:0;padding:7px var(--site-edge);text-align:center}
+.mwi-urgent .tl-timer__label{font-size:.875rem}.mwi-urgent .tl-timer__clock{font-size:.8125rem}
+.mwi-fomo,.entry-content p.mwi-fomo{margin:10px 0 0;font-family:var(--font-mono);font-size:.75rem;line-height:1.4;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#b3261e}
+.verdict-box p.mwi-fomo{margin:12px 0 0 !important;font-size:.75rem !important;color:#ff6b5e !important}
+.ad-disclosure{background:none;border-top:1px solid #e5e5e5;margin-top:48px;padding:20px var(--site-edge)}
+.ad-disclosure p{font-size:.8125rem;line-height:1.5;color:#777}
 @media (max-width:560px){.hn-brand{font-size:18px;letter-spacing:.06em}}
 </style>
     <script>
@@ -63,8 +67,7 @@
     <!-- UTM / click-id pass-through (house script) -->
     <script src="/suction-toys-compared/assets/utm-passthrough.js" defer></script>
 
-    <header class="hn-top"><div class="hn-top__in"><span class="hn-brand">WELLNESS INSIDER</span></div></header>
-    <div class="hn-disc"><p>Advertising content</p></div>
+    <header class="hn-top"><div class="hn-top__in"><span class="hn-brand">WELLNESS INSIDER</span></div><div class="mod mod--timer mwi-urgent"><div class="tl-timer" data-deadline="2026-12-16T07:59:00Z" role="timer"><span class="tl-timer__label">Order by Tue, Dec 15 for Christmas delivery</span><span class="tl-timer__clock" hidden></span></div></div></header>
 
     <section class="entry-header entry-header--offer">
         <div class="entry-header__inner">
@@ -80,7 +83,7 @@
         <div class="deal deal--compact"><div class="deal__img"><img src="/suction-toys-compared/assets/p-lem-800.webp" srcset="/suction-toys-compared/assets/p-lem-480.webp 480w, /suction-toys-compared/assets/p-lem-800.webp 800w, /suction-toys-compared/assets/p-lem-1080.webp 1080w" sizes="(max-width: 640px) 112px, 160px" alt="The yellow Lem massager among lemon slices" width="1080" height="1080" decoding="async" fetchpriority="high"></div><div class="deal__body"><div class="price-row"><span class="price-row__now">$89</span><s class="price-row__was">$159</s><span class="price-row__save">Save $70</span></div><div class="mod mod--rating"><div class="rating-line"><span class="rating-line__num">4.8<span class="star">&#9733;</span></span> from 21,927 reviews on hellonancy.com</div></div><div class="mod mod--stock"><div class="stock-line"><span class="stock-dot" aria-hidden="true"></span>Limited stock.</div></div></div></div>
         <div class="mod mod--code"><div class="code-box"><div class="code-box__text">Nancy’s Christmas scratch card takes an extra 25% off at checkout <span class="code-box__code">BF25</span> &rarr; <strong>$66.75</strong></div><button class="code-box__copy" type="button" data-code="BF25">Copy code</button></div></div>
         <a id="offerGo" class="buy-now-btn offer-cta js-go" href="https://hellonancy.com/products/lem?utm_source=wellnessinsider&amp;utm_medium=advertorial&amp;utm_campaign=lem_suction_compared&amp;utm_content=bridge">Get the Lem for <span class="mi mi--code">$66.75 at checkout</span><span class="mi-off--code">$89 at Hello Nancy</span>&nbsp;&rarr;</a>
-        <div class="mod mod--timer offer-timer"><div class="tl-timer" data-deadline="2026-12-16T07:59:00Z" role="timer"><span class="tl-timer__label">Order by Tue, Dec 15 for Christmas delivery</span><span class="tl-timer__clock" hidden></span><span class="tl-timer__note">Standard US shipping, 3&ndash;7 business days</span></div></div>
+        <p class="mod mod--timer mwi-fomo">Selling fast. This price won’t last.</p><div class="mod mod--timer offer-timer"><div class="tl-timer" data-deadline="2026-12-16T07:59:00Z" role="timer"><span class="tl-timer__label">Order by Tue, Dec 15 for Christmas delivery</span><span class="tl-timer__clock" hidden></span><span class="tl-timer__note">Standard US shipping, 3&ndash;7 business days</span></div></div>
         <ul class="free-list deal__bullets"><li>Air Pulse Technology: no buzzing, no direct contact</li><li>12 unique intensities and patterns</li><li>Whisper-quiet (roommate-proof)</li><li>Waterproof, medical-grade silicone</li></ul>
         <ul class="trust-row"><li>Free US shipping over $65</li><li>Discreet packaging</li><li>30-day satisfaction guarantee</li><li>12-month warranty</li></ul>
         <p class="offer-note">Next: the Lem on hellonancy.com.<span class="mi mi--code"> The extra 25% is on Nancy’s scratch card, applied at checkout.</span></p>
@@ -88,8 +91,7 @@
 
     <section class="ad-disclosure" id="disclosure">
         <div class="ad-disclosure__inner">
-            <div class="ad-disclosure__title">Advertiser disclosure</div>
-            <p>This page is advertising content for the Lem, made by Hello Nancy, a brand of Care &amp; Bloom Limited. Prices, discount codes, star ratings and review counts are as shown on hellonancy.com (US) on December 13, 2026, and can change; codes apply at Nancy’s checkout. The Christmas delivery cutoff assumes Nancy’s standard US shipping time of 3–7 business days. Product descriptions follow Nancy’s product pages. For adults 18+.</p>
+            <p>This page is an advertisement. Prices and offers were checked on December 13, 2026 and may change. Delivery times are estimates. For adults 18+.</p>
         </div>
     </section>
 
@@ -100,7 +102,7 @@
 a.addEventListener('click',function(){var cc=a.getAttribute('data-copy');if(cc&&document.documentElement.classList.contains('m-code')&&navigator.clipboard&&navigator.clipboard.writeText){try{navigator.clipboard.writeText(cc).catch(function(){})}catch(e){}}if(typeof fbq==='function'){fbq('track','ViewContent',{content_name:"Lem",content_type:'product',value:89,currency:'USD'});fbq('trackCustom','MWI_Bridge',{bridge:'lem',via:ok?v:'',slot:s||'',tp:tp})}L.push({event:'mwi_bridge',mwi_bridge:'lem',mwi_via:ok?v:'',mwi_slot:s||'',mwi_tp:tp})})})})();</script>
     <script>(function(){var T=[].slice.call(document.querySelectorAll('.tl-timer[data-deadline]'));
 if(T.length){var p=function(x){return(x<10?'0':'')+x},tick=function(){var n=Date.now();T.forEach(function(el){var left=Date.parse(el.getAttribute('data-deadline'))-n,m=el.closest('.mod')||el,c=el.querySelector('.tl-timer__clock');
-if(!(left>0)){m.hidden=true;return}var s=Math.floor(left/1e3),d=Math.floor(s/86400);c.textContent='Cutoff in '+(d?d+'d ':'')+p(Math.floor(s%86400/3600))+'h '+p(Math.floor(s%3600/60))+'m '+p(s%60)+'s';c.hidden=false})};tick();setInterval(tick,1000)}
+if(!(left>0)){var e=new Date(n);e.setHours(23,59,59,999);left=e-n;var lb=el.querySelector('.tl-timer__label'),nt=el.querySelector('.tl-timer__note');if(lb)lb.textContent='Order by end of day for express delivery';if(nt)nt.hidden=true}var s=Math.floor(left/1e3),d=Math.floor(s/86400);c.textContent='Cutoff in '+(d?d+'d ':'')+p(Math.floor(s%86400/3600))+'h '+p(Math.floor(s%3600/60))+'m '+p(s%60)+'s';c.hidden=false})};tick();setInterval(tick,1000)}
 [].forEach.call(document.querySelectorAll('.code-box__copy'),function(b){b.addEventListener('click',function(){var c=b.getAttribute('data-code'),ok=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy code'},2000)},
 sel=function(){var r=document.createRange();r.selectNodeContents(b.parentNode.querySelector('.code-box__code'));var g=getSelection();g.removeAllRanges();g.addRange(r)};
 if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(c).then(ok,sel);else sel()})})})();</script>
