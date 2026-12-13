@@ -36,7 +36,6 @@ html:has(.hn-page) body{margin:0;background:#f8f8f8}
  text-decoration:none;font-weight:600;font-size:17px;border-radius:2px;text-align:center}
 .hn-btn:hover{background:#333}.hn-btn.is-sm{width:auto;min-height:40px;padding:8px 16px;font-size:15px;white-space:nowrap}
 .hn-disc{background:var(--chip);font-size:13px;color:var(--soft)}.hn-disc p{margin:0;padding:6px 0}
-.hn-link{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 .hn-hero{padding:24px 0 8px}.hn-eyebrow{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:10px}
 .hn-lead{font-size:19px;color:var(--soft)}
 .hn-hero-img{margin:18px 0 14px}.hn-hero-img figcaption{font-size:13px;color:var(--soft);margin-top:6px}
@@ -59,8 +58,6 @@ html:has(.hn-page) body{margin:0;background:#f8f8f8}
 .hn-foot{border-top:1px solid var(--line);margin-top:30px;padding:20px 0 90px;font-size:13px;color:var(--soft)}
 .hn-sticky{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--paper);border-top:1px solid var(--line);padding:10px 16px;display:none}
 .hn-sticky.is-on{display:block}.hn-sticky .hn-btn{min-height:48px;max-width:728px;margin:0 auto}
-dialog#hn-disclosure{max-width:560px;border:1px solid var(--line);padding:20px;font-size:15px}
-dialog#hn-disclosure::backdrop{background:rgba(0,0,0,.4)}
 .hn-trust{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:14px}
 .hn-trust li::before{content:"✓ ";font-weight:700}
 .hn-back{display:inline-block;margin:14px 0 0;font-size:15px}
@@ -77,7 +74,7 @@ clarity("set","landing_page","lem-in-their-own-words-offer");
 </head>
 <body><div class="hn-page">
 <header class="hn-top"><div class="hn-wrap"><span class="hn-brand">WELLNESS INSIDER</span></div></header>
-<div class="hn-disc"><div class="hn-wrap"><p>Advertising content for the Lem. <button type="button" class="hn-link" data-open-disclosure>Advertiser disclosure</button></p></div></div>
+<div class="hn-disc"><div class="hn-wrap"><p>Advertising content</p></div></div>
 <main class="hn-wrap"><section class="hn-hero">
 <span class="hn-eyebrow">Your next step</span>
 <h1>The Lem, at Hello Nancy</h1>
@@ -90,15 +87,8 @@ clarity("set","landing_page","lem-in-their-own-words-offer");
 <a class="hn-back" id="offerBack" href="/lem-in-their-own-words/" hidden>&larr; Back to the article</a>
 </section></main>
 <footer class="hn-foot"><div class="hn-wrap"><p><strong>Advertiser disclosure:</strong> This page is advertising content for the Lem, made by Hello Nancy, a brand of Care &amp; Bloom Limited. It’s not an independent report, and this relationship affects which reviews appear and how they’re presented.</p>
-<p>The price, rating and offer are as shown on hellonancy.com on December 13, 2026, and can change. The scratch-card discount is applied by Hello Nancy at checkout.</p>
-<p><button type="button" class="hn-link" data-open-disclosure>Advertiser disclosure</button></p></div></footer>
-<dialog id="hn-disclosure" aria-labelledby="hn-dtitle"><h2 id="hn-dtitle">Advertiser disclosure</h2><p>This page is advertising content for the Lem, made by Hello Nancy, a brand of Care &amp; Bloom Limited. It’s not an independent report, and this relationship affects which reviews appear and how they’re presented.</p>
-<p><button type="button" class="hn-link" data-close-disclosure>Close</button></p></dialog>
+<p>The price, rating and offer are as shown on hellonancy.com on December 13, 2026, and can change. The scratch-card discount is applied by Hello Nancy at checkout.</p></div></footer>
 </div>
-<script>(function(){var d=document.getElementById("hn-disclosure");if(!d)return;
-var o=document.querySelectorAll("[data-open-disclosure]");for(var i=0;i<o.length;i++){o[i].addEventListener("click",function(){if(d.showModal){d.showModal()}else{d.setAttribute("open","")}})}
-var c=d.querySelectorAll("[data-close-disclosure]");for(var j=0;j<c.length;j++){c[j].addEventListener("click",function(){if(d.close){d.close()}else{d.removeAttribute("open")}})}
-d.addEventListener("click",function(e){if(e.target===d&&d.close){d.close()}});})();</script>
 <script>(function(){
 var q=new URLSearchParams(location.search),via=q.get("via"),slot=q.get("slot"),ok=/^[a-z0-9-]{2,24}$/;
 if(via!=="mwi-voices")via=null;if(!slot||!ok.test(slot))slot=null;
